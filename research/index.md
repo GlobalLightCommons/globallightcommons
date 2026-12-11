@@ -110,7 +110,7 @@ page_css: /assets/css/research.css
 
       <a
         class="research-button"
-        href="{{ '/events/' | relative_url }}"
+        href="{{ '/news/' | relative_url }}"
       >
         View our global initiatives →
       </a>

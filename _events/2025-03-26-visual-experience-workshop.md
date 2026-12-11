@@ -20,6 +20,4 @@ description_2: >-
 location: "Online (Worldwide)"
 participants: "Representatives from 9 countries"
 
-link_text: "View Workshop Materials"
-external_url: "https://globallightcommons.org/register"
 ---
